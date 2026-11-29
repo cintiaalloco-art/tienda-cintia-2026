@@ -1578,6 +1578,19 @@
         "images/gorra-nasly-n128-mwwndfad-1.jpg",
         "images/gorra-nasly-n128-mwwndfad-2.jpg"
       ]
+    },
+    {
+      "numero": "N129",
+      "nro": 25,
+      "nombre": "Gorra \"Katseye\"",
+      "categoria": "Otras",
+      "descripcion": "Con strass plata Hotfix",
+      "precio": "$38.000",
+      "fotos": [
+        "images/gorra-katseye-n129-mx2a4imd-1.jpg",
+        "images/gorra-katseye-n129-mx2a4imd-2.jpg",
+        "images/gorra-katseye-n129-mx2a4imd-3.jpg"
+      ]
     }
   ]
 }
