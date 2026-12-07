@@ -790,6 +790,31 @@
       ]
     },
     {
+      "numero": "N126",
+      "nro": 16,
+      "nombre": "Gorra \"Asha\"",
+      "categoria": "Niñas",
+      "descripcion": "Con apliques + medias perlas",
+      "precio": "$30.000",
+      "fotos": [
+        "images/gorra-asha-n126-mwvxstc8-1.jpg",
+        "images/gorra-asha-n126-mwvxstc8-2.jpg"
+      ]
+    },
+    {
+      "numero": "N127",
+      "nro": 17,
+      "nombre": "Gorra \"Renata\"",
+      "categoria": "Niñas",
+      "descripcion": "Con aplique + medias perlas y strass",
+      "precio": "$30.000",
+      "fotos": [
+        "images/gorra-renata-n127-mwvy2b7e-1.jpg",
+        "images/gorra-renata-n127-mwvy2b7e-2.jpg",
+        "images/gorra-renata-n127-mwvy2b7e-3.jpg"
+      ]
+    },
+    {
       "numero": "N006",
       "nombre": "Gorra Fuxion",
       "categoria": "Fuxion",
@@ -1171,6 +1196,19 @@
       ]
     },
     {
+      "numero": "N129",
+      "nro": 25,
+      "nombre": "Gorra \"Katseye\"",
+      "categoria": "Otras",
+      "descripcion": "Con strass plata Hotfix",
+      "precio": "$38.000",
+      "fotos": [
+        "images/gorra-katseye-n129-mx2a4imd-1.jpg",
+        "images/gorra-katseye-n129-mx2a4imd-2.jpg",
+        "images/gorra-katseye-n129-mx2a4imd-3.jpg"
+      ]
+    },
+    {
       "numero": "N086",
       "nombre": "Gorra Kandhy",
       "categoria": "Khandy",
@@ -1253,7 +1291,7 @@
       "nombre": "Gorra Zeinep",
       "categoria": "Zeinep",
       "descripcion": "Con strass + Guipur",
-      "precio": "$35.000",
+      "precio": "$40.000",
       "fotos": [
         "images/gorra-zeinep-n-3-n110-mvywyjqd-1.jpg",
         "images/gorra-zeinep-n-3-n110-mvywyjqd-2.jpg",
@@ -1266,13 +1304,29 @@
       "nombre": "Gorra Zeinep",
       "categoria": "Zeinep",
       "descripcion": "Denim celeste con aplique de guipur negro y strass.",
-      "precio": "$35.000",
+      "precio": "$40.000",
       "fotos": [
         "images/zeinep-no4-1.jpg",
         "images/zeinep-no4-2.jpg",
         "images/zeinep-no4-3.jpg"
       ],
       "nro": 4
+    },
+    {
+      "numero": "N130",
+      "nro": 5,
+      "nombre": "Gorra \"Zeinep\"",
+      "categoria": "Zeinep",
+      "descripcion": "Con guipiur + strass Hotfix",
+      "precio": "$40.000",
+      "fotos": [
+        "images/gorra-zeinep-n130-mxck5t04-1.jpg",
+        "images/gorra-zeinep-n130-mxck5t04-2.jpg",
+        "images/gorra-zeinep-n130-mxck5t04-3.jpg"
+      ],
+      "videos": [
+        "videos/gorra-zeinep-n130-mxck5t04.mp4"
+      ]
     },
     {
       "numero": "N019",
@@ -1385,6 +1439,18 @@
         "images/gorra-nasly-n125-mwdp6n1x-1.jpg",
         "images/gorra-nasly-n125-mwdp6n1x-2.jpg",
         "images/gorra-nasly-n125-mwdp6n1x-3.jpg"
+      ]
+    },
+    {
+      "numero": "N128",
+      "nro": 2,
+      "nombre": "Gorra \"Nasly\"",
+      "categoria": "Nasly",
+      "descripcion": "Con aplique y galón de strass",
+      "precio": "$34.000",
+      "fotos": [
+        "images/gorra-nasly-n128-mwwndfad-1.jpg",
+        "images/gorra-nasly-n128-mwwndfad-2.jpg"
       ]
     },
     {
@@ -1541,72 +1607,6 @@
         "images/niamh-3.jpg"
       ],
       "nro": 3
-    },
-    {
-      "numero": "N126",
-      "nro": 16,
-      "nombre": "Gorra \"Asha\"",
-      "categoria": "Niñas",
-      "descripcion": "Con apliques + medias perlas",
-      "precio": "$30.000",
-      "fotos": [
-        "images/gorra-asha-n126-mwvxstc8-1.jpg",
-        "images/gorra-asha-n126-mwvxstc8-2.jpg"
-      ]
-    },
-    {
-      "numero": "N127",
-      "nro": 17,
-      "nombre": "Gorra \"Renata\"",
-      "categoria": "Niñas",
-      "descripcion": "Con aplique + medias perlas y strass",
-      "precio": "$30.000",
-      "fotos": [
-        "images/gorra-renata-n127-mwvy2b7e-1.jpg",
-        "images/gorra-renata-n127-mwvy2b7e-2.jpg",
-        "images/gorra-renata-n127-mwvy2b7e-3.jpg"
-      ]
-    },
-    {
-      "numero": "N128",
-      "nro": 2,
-      "nombre": "Gorra \"Nasly\"",
-      "categoria": "Nasly",
-      "descripcion": "Con aplique y galón de strass",
-      "precio": "$34.000",
-      "fotos": [
-        "images/gorra-nasly-n128-mwwndfad-1.jpg",
-        "images/gorra-nasly-n128-mwwndfad-2.jpg"
-      ]
-    },
-    {
-      "numero": "N129",
-      "nro": 25,
-      "nombre": "Gorra \"Katseye\"",
-      "categoria": "Otras",
-      "descripcion": "Con strass plata Hotfix",
-      "precio": "$38.000",
-      "fotos": [
-        "images/gorra-katseye-n129-mx2a4imd-1.jpg",
-        "images/gorra-katseye-n129-mx2a4imd-2.jpg",
-        "images/gorra-katseye-n129-mx2a4imd-3.jpg"
-      ]
-    },
-    {
-      "numero": "N130",
-      "nro": 5,
-      "nombre": "Gorra \"Zeinep\"",
-      "categoria": "Zeinep",
-      "descripcion": "Con guipiur + strass Hotfix",
-      "precio": "$40.000",
-      "fotos": [
-        "images/gorra-zeinep-n130-mxck5t04-1.jpg",
-        "images/gorra-zeinep-n130-mxck5t04-2.jpg",
-        "images/gorra-zeinep-n130-mxck5t04-3.jpg"
-      ],
-      "videos": [
-        "videos/gorra-zeinep-n130-mxck5t04.mp4"
-      ]
     }
   ]
 }
