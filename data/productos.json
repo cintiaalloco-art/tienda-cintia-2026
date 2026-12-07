@@ -1607,6 +1607,19 @@
         "images/niamh-3.jpg"
       ],
       "nro": 3
+    },
+    {
+      "numero": "N131",
+      "nro": 26,
+      "nombre": "Gorra \"BTS\"",
+      "categoria": "Otras",
+      "descripcion": "Con strass rojo Hotfix 2 mm.",
+      "precio": "$36.000",
+      "fotos": [
+        "images/gorra-bts-n131-mxdrpzm0-1.jpg",
+        "images/gorra-bts-n131-mxdrpzm0-2.jpg",
+        "images/gorra-bts-n131-mxdrpzm0-3.jpg"
+      ]
     }
   ]
 }
