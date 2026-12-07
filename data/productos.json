@@ -1591,6 +1591,22 @@
         "images/gorra-katseye-n129-mx2a4imd-2.jpg",
         "images/gorra-katseye-n129-mx2a4imd-3.jpg"
       ]
+    },
+    {
+      "numero": "N130",
+      "nro": 5,
+      "nombre": "Gorra \"Zeinep\"",
+      "categoria": "Zeinep",
+      "descripcion": "Con guipiur + strass Hotfix",
+      "precio": "$40.000",
+      "fotos": [
+        "images/gorra-zeinep-n130-mxck5t04-1.jpg",
+        "images/gorra-zeinep-n130-mxck5t04-2.jpg",
+        "images/gorra-zeinep-n130-mxck5t04-3.jpg"
+      ],
+      "videos": [
+        "videos/gorra-zeinep-n130-mxck5t04.mp4"
+      ]
     }
   ]
 }
